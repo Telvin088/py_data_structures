@@ -1,0 +1,59 @@
+1.tuples: are like locked lists
+====================================================================================
+
+
+2.creating_tuples__.single_item_tuples_must_have_a_comma
+name = ("Telvin",)
+====================================================================================
+
+
+3.ACCESSING_TUPLE_ITEMS_using_INDEXING
+fruits = ("apple", "banana", "cherry")
+print(fruits[0]) # apple
+print(fruits[-1]) # cherry
+====================================================================================
+
+
+4.TUPLE_SLICING
+numbers = (10, 20, 30, 40, 50)
+print(numbers[1:4]) # (20, 30, 40)
+====================================================================================
+
+
+5.TUPLES_ARE_IMMUTABLE
+fruits = ("apple", "banana")
+fruits[0] = "mango" # ERROR
+
+# workaround (convert to list)
+fruits = ("apple", "banana")
+fruits = list(fruits)
+fruits.append("mango")
+fruits = tuple(fruits)
+print(fruits)
+====================================================================================
+
+
+6.LOOPING_THROUGH_TUPLE
+colors = ("red", "green", "blue")
+for color in colors:
+  print(color)
+====================================================================================
+
+
+7.TUPLE_PACKING_AND_UNPACKING
+# tuple packing
+student = ("Telvin", 23, "IT")
+
+# tuple unpacking: number of variables must match items!
+name, age, course = student
+print(name) # Telvin
+print(age) # 23
+print(course) # IT
+====================================================================================
+
+
+8.TUPLE_METHODS
+nums = (1, 2, 2, 3)
+nums.count(2) # 2
+nums.index(3) # 3
+====================================================================================

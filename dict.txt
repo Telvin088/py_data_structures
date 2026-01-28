@@ -1,0 +1,140 @@
+1.CREATING_DICTIONARIES 
+my_dict = {}
+
+# or use dict() constructor
+locations = dict()
+===================================================================================
+
+
+2.WITH_VALUES
+students = {
+  "name": "Telvin",
+  "age": 23,
+  "country": "Kenya"
+}
+===================================================================================
+
+
+3.ACCESSING_VALUES
+print(students["age"]) # -> 21
+
+# or
+print(students.get("name"))
+print(students.get("age", 0)) -> 0 being the default value
+===================================================================================
+
+
+4.ADDING_AND_UPDATING_ITEMS
+car = {
+  "brand": "Toyota",
+  "model": "Corolla",
+  "year": 2020
+}
+
+# add new key
+car["color"] = "Blue"
+
+# update existing key
+car["year"] = 2020
+===================================================================================
+
+
+5.REMOVING_ITEMS
+# remove specific key
+car.pop("model")
+
+# or
+del car["color"]
+
+# remove everything
+car.clear()
+===================================================================================
+
+
+6.DICTIONARY_METHODS
+# all keys
+cars.keys()
+
+# all values
+cars.values()
+
+# key-value pairs
+cars.items()
+===================================================================================
+
+
+7.LOOPING_THROUGH_DICTIONARIES
+# loop through keys
+for key in car:
+  print(key)
+
+# loop through values
+for value in car.values():
+  print(value)
+
+# loop through key-value pairs
+for key, value in car.items():
+  print(key, ":", value)
+===================================================================================
+
+
+8.NESTED_DICTIONARIES
+users = {
+  "user1": {
+    "name": "Telvin",
+    "email": "telvin@gmail.com"
+  },
+  "user2": {
+    "name": "Isaac",
+    "email": "isaac@gmail.com"
+  }
+}
+
+# access nested data
+print(users["user1"]["email"])
+===================================================================================
+
+
+9.LOOP_and_ENUMERATE
+expenses = {
+  "food": 4500,
+  "transport": 1200,
+  "internet": 1500
+}
+
+# enumerate for key
+for index, key in enumerate(expenses):
+  print(index, key)
+
+# enumerate for values only
+for index, value in enumerate(expenses.values()):
+  print(index, value)
+
+# enumerate for key-value pairs
+for index, (key, value) in enumerate(expenses.items()):
+  print(index+1, key, ": ", value)
+===================================================================================
+
+
+10.PRACTICAL_EXERCISE
+product = {
+  "name": "Laptop",
+  "price": 80000,
+  "stock": 5
+}
+
+# print product name
+print(product.get("name"))
+
+# update price
+product["price"] = 75000
+print(product)
+
+# add key-value pair
+product["brand"] = "HP"
+print(product)
+
+# loop and print all key-value pairs
+for key, value in product.items():
+  print(key, ": ", value)
+===================================================================================

@@ -1,0 +1,93 @@
+1.sets: are no duplicates, fast lookup data structures
+====================================================================================
+
+
+2.no_duplicates: if you repeat values python only keeps one
+numbers = {1, 2, 2, 3, 3, 3}
+print(numbers) # {1, 2, 3}
+====================================================================================
+
+
+3.CREATING_SETS
+# using curly braces
+fruits = {"apple", "banana", "cherry"}
+
+# using set()
+letters = set(["a", "b", "c"])
+
+# empty set
+empty = {} # this is a dictionary
+empty = set() # correct way
+====================================================================================
+
+
+4.ACCESSING_SET_ELEMENTS
+# cannot access by index because sets are not indexed
+my_set = [0] # ERROR
+
+# instead loop through it:
+for item in my_set:
+  print(item)
+
+# or check membership
+print("apple" in fruits) # True if apple is in fruits set
+====================================================================================
+
+
+5.ADDING_AND_REMOVING_ELEMENTS
+# add one element
+fruits.add("orange")
+
+# add multiple elements
+fruits.update(["pineapple", "avocado"])
+
+# remove elements
+fruits.remove("banana") # ERROR: if item not found
+fruits.discard("pear") # no error if missing
+
+# remove random items
+fruits.pop()
+
+# clear set
+fruits.clear()
+====================================================================================
+
+
+6.SET_OPERATIONS
+# assume we have 2 sets:
+A = {1, 2, 3, 4, 5}
+B = {3, 4, 5, 6}
+
+# union (combine)
+print(A | B)
+# or
+A.union(B)
+=====================================
+
+# intersection (common items)
+print(A & B)
+# or
+A.intersection(B)
+=====================================
+
+# difference (A minus B)
+print(A - B)
+# or
+A.difference(B)
+=====================================
+
+# symmetric difference (not common)
+print(A ^ B)
+# or
+A.symmetric_difference(B)
+=====================================
+
+# subsets:if elements in A are also in B and
+# supersets:if B contains all elements of A
+A = {1, 2}
+B = {1, 2, 3, 4}
+
+A.issubset(B) # True
+B.issuperset(A) # True
+====================================================================================
+
